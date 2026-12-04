@@ -32,6 +32,22 @@ draft: false
 - `tags`：可选，不需要标签就不写
 - `draft`：`true` 为草稿（不会发布），`false` 为正式发布
 
+### 在文章中插入图片
+
+将图片放到 `static/images/` 目录下，然后在 Markdown 中引用：
+
+```
+![图片说明](/images/my-photo.jpg)
+```
+
+例如，图片路径为 `static/images/screenshot.png`，则在文章中写：
+
+```markdown
+![截图](/images/screenshot.png)
+```
+
+> 注意：`static/` 目录下的文件会原样复制到站点根目录，所以引用路径以 `/images/` 开头，不需要写 `static/`。
+
 ### 构建生产版本
 
 ```bash
@@ -46,7 +62,8 @@ hugo --gc --minify --baseURL https://chenyi852.github.io/
 ├── content/posts/    # 博客文章（Markdown）
 ├── content/about.md  # 关于页
 ├── content/archive.md # 归档页
-├── themes/PaperMod/  # 主题（git submodule）
+├── static/images/    # 图片资源
+├── themes/PaperMod/  # 主题（直接内置）
 ├── hugo.toml         # 站点配置
 ├── .github/workflows/hugo.yml  # GitHub Actions 自动部署
 └── archetypes/       # 新文章模板
