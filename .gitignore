@@ -7,3 +7,6 @@ npm-debug.log
 */*/.DS_Store
 .vscode
 hugo.exe
+
+## codearts文件夹
+.arts/
